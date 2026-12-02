@@ -1,4 +1,4 @@
-# Hey, I'm Prakalya! 👋
+![Prakalya's Profile Banner](./profile-banner.png)
 
 ### Computer Science Student | Software Engineering | AI/ML
 
@@ -49,10 +49,18 @@ I enjoy building practical software solutions, exploring machine learning, and t
 - Software Engineering
 
 ---
+### 📊 GitHub Overview
 
-### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=prak310&show_icons=true&hide_border=true&bg_color=17191C&title_color=A3E635&icon_color=A3E635&text_color=F4F4F5" height="165" />
+  <img src="https://streak-stats.demolab.com?user=prak310&theme=dark&hide_border=true&background=17191C&ring=A3E635&fire=A3E635&currStreakLabel=A3E635" height="165" />
+</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prak310&show_icons=true&hide_border=true&bg_color=17191C&title_color=A3E635&icon_color=A3E635&text_color=F4F4F5)
+### 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prak310&bg_color=17191C&color=F4F4F5&line=A3E635&point=D9F99D&area=true&hide_border=true" width="100%" />
+</p>
 
 ---
 
