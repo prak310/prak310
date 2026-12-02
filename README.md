@@ -1,4 +1,4 @@
-![Prakalya's Profile Banner](./profile-banner.png)
+![Prakalya's Profile Banner](./prak310-graphite-lime-banner.png)
 
 ### Computer Science Student | Software Engineering | AI/ML
 
